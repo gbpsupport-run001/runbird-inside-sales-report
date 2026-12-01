@@ -5,9 +5,10 @@
 --shadow:0 6px 24px rgba(255,138,61,.10),0 2px 6px rgba(43,33,24,.05);
 }
 .flow{margin:4px 0 16px}
-.frow{display:flex;align-items:stretch;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.frow{display:flex;align-items:stretch;gap:6px;flex-wrap:nowrap;overflow-x:auto;margin-bottom:8px;padding-bottom:4px}
+.fmerge{flex:1 1 30px;border-top:2px dashed var(--orange2);align-self:center;min-width:24px}
 .flabel{align-self:center;font-weight:800;font-size:13px;color:var(--orange);min-width:26px}
-.fbox{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:7px 10px;text-align:center;min-width:84px;box-shadow:var(--shadow)}
+.fbox{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:7px 10px;text-align:center;min-width:84px;box-shadow:var(--shadow);white-space:nowrap;flex:0 0 auto}
 .fbox span{display:block;font-size:11px;color:var(--mut)}
 .fbox b{font-size:19px;color:var(--fg)}
 .fbox.tot{border-color:var(--orange)}
@@ -127,15 +128,15 @@ section.in h2 .no{animation:fadeUp .5s ease}
 <div class=k>
 <div><span class=lab>アポ数</span><b class=count data-to="55">0</b><span>目標103件 ・ 達成率53.4%<br>アポ率 1.31%</span></div>
 <div><span class=lab>入室数</span><b class=count data-to="39">0</b><span>目標56件 ・ 達成率69.6%<br>再営は1行動として数える</span></div>
-<div><span class=lab>受注数</span><b class=count data-to="2" data-suffix="件">0</b><span>目標15件 ・ 達成率13.3%</span></div>
+<div><span class=lab>GET数</span><b class=count data-to="2" data-suffix="件">0</b><span>目標15件 ・ 達成率13.3%</span></div>
 <div><span class=lab>初期費用</span><b class=count data-to="37" data-suffix="万円">0</b><span>¥370,000</span></div>
 <div><span class=lab>月額費用</span><b class=count data-to="4.6" data-dec="1" data-suffix="万円">0</b><span>新規月額 ¥46,000／月</span></div>
 </div></div>
 
 <section>
 <h2><span class=no>01</span>目標と進捗</h2>
-<div class=prow><div>受注（目標15件）</div><div class=bar><i data-w="13.3%"></i></div><div class=v>2件 ・ 13.3%</div></div>
-<div class=prow><div>受注率（想定27%）</div><div class="bar p"><i data-w="18.9%"></i></div><div class=v>5.1%</div></div>
+<div class=prow><div>GET（目標15件）</div><div class=bar><i data-w="13.3%"></i></div><div class=v>2件 ・ 13.3%</div></div>
+<div class=prow><div>GET率（想定27%）</div><div class="bar p"><i data-w="18.9%"></i></div><div class=v>5.1%</div></div>
 <div class=prow><div>アポ（目安103件）</div><div class="bar s"><i data-w="53.4%"></i></div><div class=v>55件 ・ 53.4%</div></div>
 <div class=prow><div>入室（目標56件）</div><div class="bar stack"><i class=s1 data-w="51.8%"></i><i class=s2 data-w="17.9%"></i></div><div class=v>39件 ・ 69.6%</div></div>
 <p class=n><span class=dot1></span>ISアポ 29件<span class=dot2></span>その他 10件</p>
@@ -155,7 +156,7 @@ section.in h2 .no{animation:fadeUp .5s ease}
 <ul>
 <li>求人リストは、有料の求人媒体のリストを増やした（11/13以降）</li>
 <li>送信メールに、Zoomのインストール案内の一文を追加した（「Zoomのインストールがおすみでない方は下記URLからダウンロードしてください」）</li>
-<li>優先順位は「アポ数を上げる → 入室率を上げる → 受注率を上げる」</li>
+<li>優先順位は「アポ数を上げる → 入室率を上げる → GET率を上げる」</li>
 <li>11万円の確定回収を11月から実施し、現状達成している</li>
 </ul>
 <h3>佐久間のアポトークの変遷</h3>
@@ -180,12 +181,13 @@ section.in h2 .no{animation:fadeUp .5s ease}
 <div class=fbox><span>詰め通過</span><b>40</b></div><div class=farr>→</div>
 <div class=fbox><span>行動（IS）</span><b>29件</b></div><div class=farr>→</div>
 <div class="fbox tot"><span>行動（合計）</span><b>39件</b></div><div class=farr>→</div>
-<div class="fbox get"><span>受注</span><b>2件</b></div>
+<div class="fbox get"><span>GET</span><b>2件</b></div>
 </div>
 <div class=frow>
 <div class=flabel>IT</div>
 <div class="fbox it"><span>IT振り</span><b>10件</b></div>
-<div class=fup>↑ 行動（合計）に合流</div>
+<div class=fmerge></div>
+<div class=fup>→ 行動（合計）に合流 ↑</div>
 </div>
 </div>
 <div class=w><table>
@@ -197,8 +199,8 @@ section.in h2 .no{animation:fadeUp .5s ease}
 <tr><td>詰め通過率</td><td>―</td><td>―</td><td>42.6%</td><td>62.5%</td></tr>
 <tr><td>行動数</td><td>20件</td><td>37件</td><td>30件（内IS行動 24件）</td><td>39件（内IS行動 29件）</td></tr>
 <tr><td>入室率（詰め通過→入室）</td><td>―</td><td>―</td><td>85.0%</td><td>87.5%</td></tr>
-<tr><td>受注件数</td><td>5件</td><td>5件</td><td>6件</td><td>2件</td></tr>
-<tr><td>受注率（受注÷行動数）</td><td>25.0%</td><td>13.5%</td><td>20.0%</td><td>5.1%</td></tr>
+<tr><td>GET件数</td><td>5件</td><td>5件</td><td>6件</td><td>2件</td></tr>
+<tr><td>GET率（GET÷行動数）</td><td>25.0%</td><td>13.5%</td><td>20.0%</td><td>5.1%</td></tr>
 <tr><td>初期費用</td><td>¥545,000</td><td>¥1,005,400</td><td>¥2,715,000</td><td>¥370,000</td></tr>
 <tr><td>新規月額</td><td>¥186,500</td><td>¥218,900</td><td>¥99,000</td><td>¥46,000</td></tr>
 </table></div>
@@ -207,7 +209,7 @@ section.in h2 .no{animation:fadeUp .5s ease}
 <section>
 <h2><span class=no>05</span>アポインター別実績</h2>
 <div class=w><table>
-<tr><th>メンバー</th><th>稼働日数</th><th>稼働日達成率</th><th>コール数</th><th>1日平均</th><th>アポ数</th><th>アポ率</th><th>詰め通過</th><th>行動数</th><th>受注</th><th>受注率</th></tr>
+<tr><th>メンバー</th><th>稼働日数</th><th>稼働日達成率</th><th>コール数</th><th>1日平均</th><th>アポ数</th><th>アポ率</th><th>詰め通過</th><th>行動数</th><th>GET</th><th>GET率</th></tr>
 <tr><td>仲村玲美</td><td>16日</td><td>76.2%</td><td>1,536件</td><td>96件</td><td>20件</td><td>1.30%</td><td>12</td><td>10</td><td>0</td><td>0.0%</td></tr>
 <tr><td>佐久間一彰</td><td>21日</td><td>100%</td><td>1,004件</td><td>48件</td><td>21件</td><td>2.09%</td><td>11</td><td>10</td><td>1</td><td>10.0%</td></tr>
 <tr><td>アヤ瑠笑夢</td><td>13日</td><td>61.9%</td><td>1,657件</td><td>127件</td><td>14件</td><td>0.84%</td><td>8</td><td>9</td><td>0</td><td>0.0%</td></tr>
@@ -217,17 +219,17 @@ section.in h2 .no{animation:fadeUp .5s ease}
 </section>
 
 <section>
-<h2><span class=no>06</span>営業マン別 受注数・受注率</h2>
+<h2><span class=no>06</span>営業マン別 GET数・GET率</h2>
 <div class=pie-wrap>
 <div class=pie style="background:conic-gradient(#FF8A3D 0 56.4%,#FFC38F 56.4% 66.7%,#38BDF8 66.7% 97.4%,#2FBF8F 97.4% 100%)"><span>行動<br>39件</span></div>
 <ul class=legend>
-<li><span class=dot style="background:#FF8A3D"></span>佐久間一彰（単独）：22件（56.4%）・受注2件・受注率9.1%</li>
-<li><span class=dot style="background:#FFC38F"></span>佐久間一彰（吉村準平が営業監督として同行）：4件（10.3%）・受注0件・受注率0.0%</li>
-<li><span class=dot style="background:#38BDF8"></span>吉村準平：12件（30.8%）・受注0件・受注率0.0%</li>
-<li><span class=dot style="background:#2FBF8F"></span>齋藤立：1件（2.6%）・受注0件・受注率0.0%</li>
-<li>佐久間一彰の合計：行動 26件・受注 2件・受注率 7.7%</li>
+<li><span class=dot style="background:#FF8A3D"></span>佐久間一彰（単独）：22件（56.4%）・GET2件・GET率9.1%</li>
+<li><span class=dot style="background:#FFC38F"></span>佐久間一彰（吉村準平が営業監督として同行）：4件（10.3%）・GET0件・GET率0.0%</li>
+<li><span class=dot style="background:#38BDF8"></span>吉村準平：12件（30.8%）・GET0件・GET率0.0%</li>
+<li><span class=dot style="background:#2FBF8F"></span>齋藤立：1件（2.6%）・GET0件・GET率0.0%</li>
+<li>佐久間一彰の合計：行動 26件・GET 2件・GET率 7.7%</li>
 <li>仲村玲美・アヤ瑠笑夢：クローザーとしての行動なし</li>
-<li>全体：行動 39件・受注 2件・受注率 5.1%</li>
+<li>全体：行動 39件・GET 2件・GET率 5.1%</li>
 </ul>
 </div>
 <details><summary>吉村準平の案件一覧（12件）</summary>
@@ -285,10 +287,10 @@ section.in h2 .no{animation:fadeUp .5s ease}
 </section>
 
 <section>
-<h2><span class=no>07</span>商談結果と受注実績</h2>
-<p>結果報告は44件、案件ベースでは39件です。案件の最終結果の内訳は、受注 2件／NG 29件／追い 4件／再営 2件／再営予定 2件です。NGの主因は「今のタイミングではない」「集客に困っていない」「金額」でした。追い4件（Hoa Fit・山田気功整体・Niinselah Shinjuku Center・どれみクリーン）とオノフメディックの再再営（12/4）は12月に続きます。よろずやDは、奥さんの了承が得られずNGになりました。LUNA BRIDALは11/30の再営結果の記録がありません。</p>
+<h2><span class=no>07</span>商談結果とGET実績</h2>
+<p>結果報告は44件、案件ベースでは39件です。案件の最終結果の内訳は、GET 2件／NG 29件／追い 4件／再営 2件／再営予定 2件です。NGの主因は「今のタイミングではない」「集客に困っていない」「金額」でした。追い4件（Hoa Fit・山田気功整体・Niinselah Shinjuku Center・どれみクリーン）とオノフメディックの再再営（12/4）は12月に続きます。よろずやDは、奥さんの了承が得られずNGになりました。LUNA BRIDALは11/30の再営結果の記録がありません。</p>
 <div class=w><table>
-<tr><th>店舗名</th><th>受注日</th><th>アポ出所</th><th>商談担当</th><th>初期費用（一括は総額）</th><th>月額</th><th>契約</th><th>運用開始</th></tr>
+<tr><th>店舗名</th><th>GET日</th><th>アポ出所</th><th>商談担当</th><th>初期費用（一括は総額）</th><th>月額</th><th>契約</th><th>運用開始</th></tr>
 <tr><td>買取はるきち（株式会社ハルスカイ）</td><td>11/5</td><td>佐久間</td><td>佐久間</td><td>¥260,000</td><td>―</td><td>3か月・一括（BUZZ＋）</td><td>12/1</td></tr>
 <tr><td>結心美装</td><td>11/25</td><td>下薗（IS振り）</td><td>佐久間</td><td>¥110,000</td><td>¥46,000</td><td>24か月（BUZZ＋）</td><td>―（初回ヒアリング12/10）</td></tr>
 <tr><td>合計 2件</td><td>―</td><td>―</td><td>―</td><td>¥370,000</td><td>¥46,000</td><td>―</td><td>―</td></tr>
