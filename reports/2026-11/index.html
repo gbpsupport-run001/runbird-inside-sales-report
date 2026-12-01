@@ -16,7 +16,13 @@
 .fbox.get b{color:#e60012}
 .fbox.it{border-style:dashed}
 .farr{align-self:center;color:var(--orange2);font-weight:700;font-size:16px}
-.fup{align-self:center;font-size:12px;color:var(--mut);font-weight:700
+.fup{align-self:center;font-size:12px;color:var(--mut);font-weight:700}
+.fdet summary{cursor:pointer;list-style:none}
+.fdet summary::-webkit-details-marker{display:none}
+.fpanel{background:#fff;border:1.5px dashed var(--orange2);border-radius:10px;padding:6px 12px;margin:0 0 10px}
+.fpanel table{width:100%;border-collapse:collapse;font-size:13px}
+.fpanel td,.fpanel th{padding:4px 6px;border-bottom:1px solid var(--line);text-align:left}
+.fpanel tr:last-child td{border-bottom:none
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.85 "Noto Sans JP","Hiragino Sans",Meiryo,sans-serif}
@@ -183,12 +189,27 @@ section.in h2 .no{animation:fadeUp .5s ease}
 <div class="fbox tot"><span>行動（合計）</span><b>39件</b></div><div class=farr>→</div>
 <div class="fbox get"><span>GET</span><b>2件</b></div>
 </div>
-<div class=frow>
+<details class=fdet>
+<summary class=frow>
 <div class=flabel>IT</div>
-<div class="fbox it"><span>IT振り</span><b>10件</b></div>
+<div class="fbox it"><span>IT振り</span><b>10件 ▾</b></div>
 <div class=fmerge></div>
 <div class=fup>→ 行動（合計）に合流 ↑</div>
-</div>
+</summary>
+<div class=fpanel><table>
+<tr><th>日付</th><th>店舗名</th><th>APO</th><th>結果</th></tr>
+<tr><td>11/4</td><td>Bar88</td><td>冨鶴</td><td>NG</td></tr>
+<tr><td>11/6</td><td>マイロジコム</td><td>本田</td><td>NG</td></tr>
+<tr><td>11/6</td><td>たまゆらの風</td><td>下堂薗</td><td>再営→NG</td></tr>
+<tr><td>11/6</td><td>山田気功整体</td><td>高城</td><td>追い</td></tr>
+<tr><td>11/18</td><td>Niinselah Shinjuku Center</td><td>窪田</td><td>再営→追い</td></tr>
+<tr><td>11/20</td><td>創作沖縄料理 二幸</td><td>田場</td><td>NG</td></tr>
+<tr><td>11/24</td><td>ZERONE</td><td>濱島</td><td>NG</td></tr>
+<tr><td>11/25</td><td>結心美装</td><td>下堂薗</td><td><span class=get>GET</span></td></tr>
+<tr><td>11/25</td><td>KAREN BAKERY</td><td>田場</td><td>NG</td></tr>
+<tr><td>11/27</td><td>オノフメディック</td><td>伊藤</td><td>再営→再再営</td></tr>
+</table></div>
+</details>
 </div>
 <div class=w><table>
 <tr><th>指標</th><th>8月</th><th>9月</th><th>10月</th><th>11月</th></tr>
