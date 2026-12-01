@@ -10,6 +10,7 @@
 .flabel{align-self:center;font-weight:800;font-size:13px;color:var(--orange);min-width:26px}
 .fbox{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:7px 10px;text-align:center;min-width:84px;box-shadow:var(--shadow);white-space:nowrap;flex:0 0 auto}
 .fbox span{display:block;font-size:11px;color:var(--mut)}
+.fbox small{display:block;font-size:10px;color:var(--mut)}
 .fbox b{font-size:19px;color:var(--fg)}
 .fbox.tot{border-color:var(--orange)}
 .fbox.get{border-color:#e60012}
@@ -187,74 +188,68 @@ section.in h2 .no{animation:fadeUp .5s ease}
 <div class=fbox><span>コール</span><b>4,197</b></div><div class=farr>→</div>
 <div class=fbox><span>接触</span><b>1,088</b></div><div class=farr>→</div>
 <div class=fbox><span>アポ</span><b>55</b></div><div class=farr>→</div>
-<div class=fbox><span>詰め通過</span><b>40</b></div><div class=farr>→</div>
+<div class=fbox><span>詰め通過</span><b>48</b><small>内 なしGo 8件</small></div><div class=farr>→</div>
 <div class=fbox><span>行動（IS）</span><b>29件</b></div><div class=farr>→</div>
 <div class="fbox tot"><span>行動（合計）</span><b>39件</b></div><div class=farr>→</div>
 <div class="fbox get"><span>GET</span><b>2件</b></div>
 </div>
 <details class=fdet>
-<summary class=fopen>詰め通過の内訳 ▾</summary>
+<summary class=fopen>詰め通過の内訳（48件） ▾</summary>
 <div class=fpanel>
-<details><summary class=fsub>行動になった（35件） ▾</summary>
+<details><summary class=fsub>行動になった（39件） ▾</summary>
 <table>
-<tr><th>日付</th><th>店舗名</th><th>結果</th></tr>
-<tr><td>11/2</td><td>Lien.Doux</td><td>NG</td></tr>
-<tr><td>11/2</td><td>Hoa Fit</td><td>追い</td></tr>
-<tr><td>11/2</td><td>熊本フィールドプロ</td><td>再営</td></tr>
-<tr><td>11/4</td><td>Bar88</td><td>NG</td></tr>
-<tr><td>11/5</td><td>買取はるきち</td><td><span class=get>GET</span></td></tr>
-<tr><td>11/6</td><td>マイロジコム</td><td>NG</td></tr>
-<tr><td>11/6</td><td>たまゆらの風</td><td>再営→NG</td></tr>
-<tr><td>11/6</td><td>山田気功整体</td><td>追い</td></tr>
-<tr><td>11/9</td><td>下町ウルフ</td><td>NG</td></tr>
-<tr><td>11/9</td><td>08-HACHI</td><td>NG</td></tr>
-<tr><td>11/10</td><td>ひだまり相談室</td><td>NG</td></tr>
-<tr><td>11/11</td><td>かなり鍼灸院</td><td>NG</td></tr>
-<tr><td>11/12</td><td>カリジュワ</td><td>NG</td></tr>
-<tr><td>11/12</td><td>ATOMY</td><td>NG</td></tr>
-<tr><td>11/13</td><td>龍雲</td><td>再営予定</td></tr>
-<tr><td>11/17</td><td>栢盛</td><td>NG</td></tr>
-<tr><td>11/18</td><td>Niinselah Shinjuku Center</td><td>再営→追い</td></tr>
-<tr><td>11/18</td><td>ほどきや晴ればれ</td><td>NG</td></tr>
-<tr><td>11/18</td><td>フットケアめぐる</td><td>NG</td></tr>
-<tr><td>11/19</td><td>ロキクリーン</td><td>NG</td></tr>
-<tr><td>11/20</td><td>創作沖縄料理 二幸</td><td>NG</td></tr>
-<tr><td>11/20</td><td>カラオケ・ダーツ・占いBAR岡山</td><td>NG</td></tr>
-<tr><td>11/24</td><td>カイロプラクティックapple</td><td>NG</td></tr>
-<tr><td>11/24</td><td>訪問フットケア 足のメンテナンス</td><td>NG</td></tr>
-<tr><td>11/24</td><td>よろずやD</td><td>再営→NG</td></tr>
-<tr><td>11/25</td><td>結心美装</td><td><span class=get>GET</span></td></tr>
-<tr><td>11/25</td><td>KAREN BAKERY</td><td>NG</td></tr>
-<tr><td>11/25</td><td>LUNA BRIDAL</td><td>再営予定</td></tr>
-<tr><td>11/27</td><td>にしむらヒーリング整体</td><td>NG</td></tr>
-<tr><td>11/27</td><td>オノフメディック</td><td>再営→再再営</td></tr>
-<tr><td>11/27</td><td>どれみクリーン</td><td>追い</td></tr>
-<tr><td>11/28</td><td>サードモーターサイクル</td><td>NG</td></tr>
-<tr><td>11/30</td><td>整体院エテル</td><td>NG</td></tr>
-<tr><td>11/30</td><td>かず接骨院</td><td>NG</td></tr>
-<tr><td>11/30</td><td>M-Labo</td><td>NG</td></tr>
+<tr><th>日付</th><th>店舗名</th><th>区分</th><th>結果</th></tr>
+<tr><td>11/2</td><td>Lien.Doux</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/2</td><td>Hoa Fit</td><td>詰め通過</td><td>追い</td></tr>
+<tr><td>11/2</td><td>熊本フィールドプロ</td><td>詰め通過</td><td>再営</td></tr>
+<tr><td>11/4</td><td>Bar88</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/5</td><td>買取はるきち</td><td>詰め通過</td><td><span class=get>GET</span></td></tr>
+<tr><td>11/6</td><td>マイロジコム</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/6</td><td>たまゆらの風</td><td>詰め通過</td><td>再営→NG</td></tr>
+<tr><td>11/6</td><td>山田気功整体</td><td>詰め通過</td><td>追い</td></tr>
+<tr><td>11/9</td><td>下町ウルフ</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/9</td><td>08-HACHI</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/9</td><td>mivo</td><td>詰めなしGo</td><td>NG</td></tr>
+<tr><td>11/10</td><td>ひだまり相談室</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/11</td><td>かなり鍼灸院</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/12</td><td>カリジュワ</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/12</td><td>ATOMY</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/13</td><td>龍雲</td><td>詰め通過</td><td>再営予定</td></tr>
+<tr><td>11/17</td><td>栢盛</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/18</td><td>Niinselah Shinjuku Center</td><td>詰め通過</td><td>再営→追い</td></tr>
+<tr><td>11/18</td><td>ほどきや晴ればれ</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/18</td><td>フットケアめぐる</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/19</td><td>ロキクリーン</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/20</td><td>創作沖縄料理 二幸</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/20</td><td>カラオケ・ダーツ・占いBAR岡山</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/24</td><td>カイロプラクティックapple</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/24</td><td>訪問フットケア 足のメンテナンス</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/24</td><td>よろずやD</td><td>詰め通過</td><td>再営→NG</td></tr>
+<tr><td>11/24</td><td>ZERONE</td><td>詰めなしGo</td><td>NG</td></tr>
+<tr><td>11/25</td><td>結心美装</td><td>詰め通過</td><td><span class=get>GET</span></td></tr>
+<tr><td>11/25</td><td>KAREN BAKERY</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/25</td><td>LUNA BRIDAL</td><td>詰め通過</td><td>再営予定</td></tr>
+<tr><td>11/26</td><td>ドックサロン フィレール</td><td>詰めなしGo</td><td>NG</td></tr>
+<tr><td>11/27</td><td>にしむらヒーリング整体</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/27</td><td>オノフメディック</td><td>詰め通過</td><td>再営→再再営</td></tr>
+<tr><td>11/27</td><td>どれみクリーン</td><td>詰め通過</td><td>追い</td></tr>
+<tr><td>11/28</td><td>サードモーターサイクル</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/28</td><td>リサイクルショップ大江</td><td>詰めなしGo</td><td>NG</td></tr>
+<tr><td>11/30</td><td>整体院エテル</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/30</td><td>かず接骨院</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>11/30</td><td>M-Labo</td><td>詰め通過</td><td>NG</td></tr>
 </table>
 </details>
-<details><summary class=fsub>行動にならなかった（5件） ▾</summary>
+<details><summary class=fsub>そのまま行動にならなかった（9件） ▾</summary>
 <table>
-<tr><th>日付</th><th>案件</th><th>理由</th></tr>
-<tr><td>11/25</td><td>14:00の案件（仲村のアポ）</td><td>店舗名・結果の記録なし</td></tr>
-<tr><td>―</td><td>ほか4件</td><td>板の記録から店舗名を特定できず</td></tr>
+<tr><th>区分</th><th>内容</th><th>理由</th></tr>
+<tr><td>詰め通過 5件</td><td>11/25 14:00の案件（仲村のアポ）</td><td>店舗名・結果の記録なし</td></tr>
+<tr><td>詰め通過 4件</td><td>店舗名を特定できず</td><td>板の記録がコード表記のため</td></tr>
+<tr><td>詰めなしGo 1件</td><td>杉田グリーンサービス</td><td>結果報告なし</td></tr>
+<tr><td>詰めなしGo 3件</td><td>ひだまり相談室・Niinselah・オノフメディックの再営分</td><td>案件自体は行動になっている</td></tr>
 </table>
 <p style="margin:8px 0 2px;font-size:12.5px;color:var(--mut)">ロキクリーンは11/19に未入室となり、翌11/20に実施しています（結果はNG）</p>
 </details>
-</div>
-</details>
-<details class=fdet>
-<summary class=fopen>詰めなしGoの内訳 ▾</summary>
-<div class=fpanel><table>
-<tr><th>日付</th><th>店舗名</th><th>APO</th><th>結果</th></tr>
-<tr><td>11/9</td><td>mivo</td><td>仲村</td><td>NG</td></tr>
-<tr><td>11/24</td><td>ZERONE</td><td>濱島</td><td>NG</td></tr>
-<tr><td>11/26</td><td>ドックサロン フィレール</td><td>アヤ</td><td>NG</td></tr>
-<tr><td>11/28</td><td>リサイクルショップ大江</td><td>佐久間</td><td>NG</td></tr>
-</table>
-<p style="margin:8px 0 2px;font-size:12.5px;color:var(--mut)">このほかに、再営で詰めなしGoになった3件（ひだまり相談室・Niinselah・オノフメディック）と、結果報告のない杉田グリーンサービスがあります</p>
 </div>
 </details>
 <details class=fdet>
@@ -284,10 +279,10 @@ section.in h2 .no{animation:fadeUp .5s ease}
 <tr><td>コール数</td><td>3,457</td><td>3,721</td><td>3,991</td><td>4,197</td></tr>
 <tr><td>アポ数</td><td>34</td><td>54</td><td>47</td><td>55</td></tr>
 <tr><td>アポ率</td><td>0.98%</td><td>1.45%</td><td>1.18%</td><td>1.31%</td></tr>
-<tr><td>詰め通過数</td><td>―</td><td>―</td><td>20件</td><td>40件</td></tr>
-<tr><td>詰め通過率</td><td>―</td><td>―</td><td>42.6%</td><td>62.5%</td></tr>
+<tr><td>詰め通過数</td><td>―</td><td>―</td><td>33件（内 詰めなしGo 13件）</td><td>48件（内 詰めなしGo 8件）</td></tr>
+<tr><td>詰め通過率</td><td>―</td><td>―</td><td>70.2%</td><td>75.0%</td></tr>
 <tr><td>行動数</td><td>20件</td><td>37件</td><td>30件（内IS行動 24件）</td><td>39件（内IS行動 29件）</td></tr>
-<tr><td>入室率（詰め通過→入室）</td><td>―</td><td>―</td><td>85.0%</td><td>87.5%</td></tr>
+<tr><td>入室率（詰め通過→入室）</td><td>―</td><td>―</td><td>90.9%</td><td>81.3%</td></tr>
 <tr><td>GET件数</td><td>5件</td><td>5件</td><td>6件</td><td>2件</td></tr>
 <tr><td>GET率（GET÷行動数）</td><td>25.0%</td><td>13.5%</td><td>20.0%</td><td>5.1%</td></tr>
 <tr><td>初期費用</td><td>¥545,000</td><td>¥1,005,400</td><td>¥2,715,000</td><td>¥370,000</td></tr>
@@ -299,11 +294,11 @@ section.in h2 .no{animation:fadeUp .5s ease}
 <h2><span class=no>05</span>アポインター別実績</h2>
 <div class=w><table>
 <tr><th>メンバー</th><th>稼働日数</th><th>稼働日達成率</th><th>コール数</th><th>1日平均</th><th>アポ数</th><th>アポ率</th><th>詰め通過</th><th>行動数</th><th>GET</th><th>GET率</th></tr>
-<tr><td>仲村玲美</td><td>16日</td><td>76.2%</td><td>1,536件</td><td>96件</td><td>20件</td><td>1.30%</td><td>12</td><td>10</td><td>0</td><td>0.0%</td></tr>
-<tr><td>佐久間一彰</td><td>21日</td><td>100%</td><td>1,004件</td><td>48件</td><td>21件</td><td>2.09%</td><td>11</td><td>10</td><td>1</td><td>10.0%</td></tr>
-<tr><td>アヤ瑠笑夢</td><td>13日</td><td>61.9%</td><td>1,657件</td><td>127件</td><td>14件</td><td>0.84%</td><td>8</td><td>9</td><td>0</td><td>0.0%</td></tr>
-<tr><td>その他（窪田・田場・濱島・下薗・本田・高城・冨鶴ほか）</td><td>―</td><td>―</td><td>―</td><td>―</td><td>―</td><td>―</td><td>9</td><td>10</td><td>1</td><td>10.0%</td></tr>
-<tr><td>合計</td><td>―</td><td>―</td><td>4,197件</td><td>―</td><td>55件</td><td>1.31%</td><td>40</td><td>39</td><td>2</td><td>5.1%</td></tr>
+<tr><td>仲村玲美</td><td>16日</td><td>76.2%</td><td>1,536件</td><td>96件</td><td>20件</td><td>1.30%</td><td>13（内なしGo 1）</td><td>10</td><td>0</td><td>0.0%</td></tr>
+<tr><td>佐久間一彰</td><td>21日</td><td>100%</td><td>1,004件</td><td>48件</td><td>21件</td><td>2.09%</td><td>13（内なしGo 2）</td><td>10</td><td>1</td><td>10.0%</td></tr>
+<tr><td>アヤ瑠笑夢</td><td>13日</td><td>61.9%</td><td>1,657件</td><td>127件</td><td>14件</td><td>0.84%</td><td>10（内なしGo 2）</td><td>9</td><td>0</td><td>0.0%</td></tr>
+<tr><td>その他（窪田・田場・濱島・下薗・本田・高城・冨鶴ほか）</td><td>―</td><td>―</td><td>―</td><td>―</td><td>―</td><td>―</td><td>12（内なしGo 3）</td><td>10</td><td>1</td><td>10.0%</td></tr>
+<tr><td>合計</td><td>―</td><td>―</td><td>4,197件</td><td>―</td><td>55件</td><td>1.31%</td><td>48（内なしGo 8）</td><td>39</td><td>2</td><td>5.1%</td></tr>
 </table></div>
 </section>
 
