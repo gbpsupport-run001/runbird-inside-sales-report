@@ -150,6 +150,8 @@ main{position:relative;z-index:2}
 #botChar{width:86px;height:86px;cursor:pointer;filter:drop-shadow(0 8px 16px rgba(43,33,24,.25));animation:bob 2.6s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 #botBubble{background:#fff;border:1.5px solid #E5A83B;border-radius:14px;padding:6px 12px;font-size:12.5px;font-weight:700;box-shadow:0 6px 24px rgba(43,33,24,.12);margin-bottom:6px;cursor:pointer}
+.tip.rtip{top:calc(100% + 4px);left:10px}
+.rtip.tipdr{left:22px}
 #botPanel{display:none;width:320px;max-width:86vw;background:#fff;border:1.5px solid #F0E4D3;border-radius:16px;box-shadow:0 18px 50px rgba(43,33,24,.25);overflow:hidden;text-align:left;margin-bottom:10px}
 #botPanel.open{display:block}
 #botHead{background:linear-gradient(120deg,#B03030,#14663F);color:#fff;padding:10px 14px;font-weight:800;font-size:14px}
@@ -177,7 +179,7 @@ main{position:relative;z-index:2}
 
 <div class=k>
 <div class=khost><span class=lab>アポ数</span><b class=count data-to="7">0</b><span class="tip rtip">目標は103件、達成率は6.8%です。コール521件からアポ7件で、アポ率は1.34%（AXTは佐久間・ アヤ分のみ。仲村分は未着）</span></div>
-<div class=khost><span class=lab>入室数</span><b class=count data-to="3">0</b><span class="tip rtip">目標は56件、達成率は5.4%です。再営は1行動として数えています。結果報告は4件ありましたが、オノフメディックは11月に行動済みの案件の継続なので、12月の行動数には含めていません</span></div>
+<div class=khost><span class=lab>行動数</span><b class=count data-to="3">0</b><span class="tip rtip">目標は56件、達成率は5.4%です。再営は1行動として数えています。結果報告は4件ありましたが、オノフメディックは11月に行動済みの案件の継続なので、12月の行動数には含めていません</span></div>
 <div class=khost><span class=lab>GET数</span><b class=count data-to="0" data-suffix="件">0</b><span class="tip rtip">目標は15件、達成率は0.0%です。12月1日〜3日の結果報告は4件すべてNGでした</span></div>
 <div class=khost><span class=lab>初期費用</span><b class=count data-to="0" data-suffix="万円">0</b><span class="tip rtip" style="left:auto;right:0">まだGETがないため0円です</span></div>
 <div class=khost><span class=lab>月額費用</span><b class=count data-to="0" data-suffix="万円">0</b><span class="tip rtip" style="left:auto;right:0">まだGETがないため0円です</span></div>
@@ -188,7 +190,7 @@ main{position:relative;z-index:2}
 <div class=prow><div>GET（目標15件）</div><div class=bar><i data-w="0%"></i></div><div class=v>0件 ・ 0.0%</div></div>
 <div class=prow><div>GET率（想定27%）</div><div class="bar p"><i data-w="0%"></i></div><div class=v>0.0%</div></div>
 <div class=prow><div>アポ（目安103件）</div><div class="bar s"><i data-w="6.8%"></i></div><div class=v>7件 ・ 6.8%</div></div>
-<div class=prow><div>入室（目標56件）</div><div class="bar stack"><i class=s1 data-w="5.4%"></i></div><div class=v>3件 ・ 5.4%</div></div>
+<div class=prow><div>行動（目標56件）</div><div class="bar stack"><i class=s1 data-w="5.4%"></i></div><div class=v>3件 ・ 5.4%</div></div>
 <p class=n>目標は11月と同水準で仮置き中です。12月の目標が決まったら差し替えます</p>
 <p class=n>11月の商談単価は1回あたり30,434円でした（齋藤立さん共有。経費140万円÷商談46件。10月は35,483円）</p>
 </section>
@@ -249,7 +251,7 @@ main{position:relative;z-index:2}
 <tr><td>詰め通過数（IS）</td><td>―</td><td>―</td><td>27件（内 詰めなしGo 9件）</td><td>36件（内 詰めなしGo 5件）</td><td>4件</td></tr>
 <tr><td>詰め通過率（IS）</td><td>―</td><td>―</td><td>58.7%</td><td>75.0%</td><td>―</td></tr>
 <tr><td>行動数</td><td>20件</td><td>37件</td><td>30件（内IS行動 24件）</td><td>39件（内IS行動 29件）</td><td>3件</td></tr>
-<tr><td>入室率（詰め通過→入室）</td><td>―</td><td>―</td><td>88.9%</td><td>80.6%</td><td>―</td></tr>
+<tr><td>行動率（詰め通過→行動）</td><td>―</td><td>―</td><td>88.9%</td><td>80.6%</td><td>―</td></tr>
 <tr><td>GET件数</td><td>5件</td><td>5件</td><td>6件</td><td>2件</td><td>0件</td></tr>
 <tr><td>GET率（GET÷行動数）</td><td style="background:#DFF3E4">25.0%</td><td>13.5%</td><td style="background:#DFF3E4">20.0%</td><td style="background:#FDE3E3">5.1%</td><td style="background:#FDE3E3">0.0%</td></tr>
 <tr><td>初期費用</td><td>¥545,000</td><td>¥1,005,400</td><td>¥2,715,000</td><td>¥370,000</td><td>¥0</td></tr>
@@ -830,7 +832,7 @@ Maria&#x27;s
 <ul>
 <li>求人リストは、有料の求人媒体のリストを増やした（11/13以降）</li>
 <li>送信メールに、Zoomのインストール案内の一文を追加した（「Zoomのインストールがおすみでない方は下記URLからダウンロードしてください」）</li>
-<li>優先順位は「アポ数を上げる → 入室率を上げる → GET率を上げる」</li>
+<li>優先順位は「アポ数を上げる → 行動率を上げる → GET率を上げる」</li>
 <li>11万円の確定回収を11月から実施し、現状達成している</li>
 </ul>
 <h3>佐久間のアポトークの変遷</h3>
@@ -853,13 +855,13 @@ Maria&#x27;s
 <h2><span class=no>06</span>アポインター別実績</h2>
 <div class=w><table>
 <tr><th>メンバー</th><th>稼働日数</th><th>稼働日達成率</th><th>コール数</th><th>接触率</th><th>1日平均</th><th>アポ数</th><th>アポ率</th><th>詰め通過</th><th>行動数</th><th>GET</th><th>GET率</th></tr>
-<tr><td>仲村玲美</td><td>―</td><td>―</td><td>―（AXT未着）</td><td>―</td><td>―</td><td>―</td><td>―</td><td>2</td><td>2</td><td>0</td><td>0.0%</td></tr>
 <tr><td>佐久間一彰</td><td>3日</td><td>100%</td><td>112件</td><td>31.3%</td><td>37件</td><td>4件</td><td style="background:#DFF3E4">3.57%</td><td>2</td><td>1</td><td>0</td><td>0.0%</td></tr>
 <tr><td>アヤ瑠笑夢</td><td>3日</td><td>100%</td><td>409件</td><td>24.2%</td><td>136件</td><td>3件</td><td>0.73%</td><td>0</td><td>0</td><td>0</td><td>―</td></tr>
+<tr><td>播磨</td><td>―</td><td>―</td><td>0件</td><td>―</td><td>0件</td><td>0件</td><td>―</td><td>0</td><td>0</td><td>0</td><td>―</td></tr>
 <tr><td>その他（伊藤ほか）</td><td>―</td><td>―</td><td>―</td><td>―</td><td>―</td><td>―</td><td>―</td><td>0</td><td>0</td><td>0</td><td>―</td></tr>
 <tr><td>合計</td><td>―</td><td>―</td><td>521件</td><td>25.7%</td><td>―</td><td>7件</td><td>1.34%</td><td>4</td><td>3</td><td>0</td><td>0.0%</td></tr>
 </table></div>
-<p class=n>緑は平均の1.5倍以上、赤は平均の半分以下（アポ率・接触率・GET率）。GET率は全員0.0%のため色付けなし。稼働日達成率は経過3日に対してのものです。仲村玲美の詰め通過・行動数は、行動共有の板と結果報告から数えています</p>
+<p class=n>緑は平均の1.5倍以上、赤は平均の半分以下（アポ率・接触率・GET率）。GET率は全員0.0%のため色付けなし。稼働日達成率は経過3日に対してのものです。仲村玲美はAXT未着のため表には入れていませんが、詰め通過2件・行動2件は合計に含んでいます</p>
 <h3>リスト区分×担当者のアポ数（AXTベース）</h3>
 <div class=w><table>
 <tr><th>リスト区分</th><th>佐久間一彰</th><th>アヤ瑠笑夢</th><th>合計</th></tr>
@@ -1095,7 +1097,7 @@ var panel=document.getElementById('botPanel'),log=document.getElementById('botLo
 var answers={
 now:'12月1日〜3日の途中経過だよ⛄ コール521件（佐久間112件・アヤ409件、仲村のAXTは未着）からアポ7件、詰め通過4件、行動3件、GETはまだ0件。結果報告は4件ともNGだったよ。アポは全部、鮮度0〜2日のリストから出ているよ！',
 dec:'12/3の事業部会議で決まった方向性だよ🎄 ①エリアは人口の多いエリアに集中、田舎は除く ②満額にこだわらず取り切る ③詰めは伝えない形でテストしてデータで判断 ④MEOアポの名乗りはITサポートに変更 ⑤炎マーク復活。詳しくは02を見てね！',
-next:'次に必要なのは、仲村玲美のAXT（12/1〜3）と、12/4以降のAXT・LINE WORKSだよ。あと12月の目標（アポ・入室・GET）が決まったら教えてね。今は11月と同じ目標で仮置きしてあるよ。',
+next:'次に必要なのは、仲村玲美のAXT（12/1〜3）と、12/4以降のAXT・LINE WORKSだよ。あと12月の目標（アポ・行動・GET）が決まったら教えてね。今は11月と同じ目標で仮置きしてあるよ。',
 merry:'メリークリスマス！🎅🎄 12月は取り返しの月。GET第1号が出たら、ここでお祝いするよ✨'
 };
 function add(txt,me){
