@@ -102,14 +102,14 @@ details .w{margin:0 10px 10px;border:0}
 .wvis{overflow:visible}
 .khost{position:relative;cursor:default}
 .khost:hover .rtip{display:block}
-.mhost{position:relative}
-.mtip{display:none;position:absolute;top:100%;left:-11px;z-index:70;width:300px;max-width:80vw;white-space:pre-line;text-align:left;font-weight:500;font-size:12px;line-height:1.65;background:#fff;color:#1d2433;border:1px solid #d8e2ec;padding:10px 12px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+.mhost{position:static}
+.mtip{display:none;position:absolute;top:0;left:calc(100% + 2px);z-index:70;width:300px;max-width:80vw;white-space:pre-line;text-align:left;font-weight:500;font-size:12px;line-height:1.65;background:#fff;color:#1d2433;border:1px solid #d8e2ec;padding:10px 12px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.28)}
 .mhost:hover .mtip{display:block}
 .rhost{position:relative;cursor:default}
-.rtip{display:none;position:absolute;top:calc(100% + 4px);left:0;width:350px;max-width:84vw;white-space:pre-line;text-align:left;font-weight:500;font-size:12px;line-height:1.65;background:#fff;color:#1d2433;border:1px solid #d8e2ec;padding:10px 12px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.28);z-index:60;max-height:46vh;overflow-y:auto}
+.rtip{display:none;position:absolute;top:100%;left:0;width:350px;max-width:84vw;white-space:pre-line;text-align:left;font-weight:500;font-size:12px;line-height:1.65;background:#fff;color:#1d2433;border:1px solid #d8e2ec;padding:10px 12px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.28);z-index:60;max-height:46vh;overflow-y:auto}
 .rhost:hover .rtip{display:block}
 .seg{position:relative;cursor:default}
-.seg>.tip{display:none;position:absolute;top:calc(100% + 6px);left:50%;transform:translateX(-50%);background:#fff;color:#1d2433;border:1px solid #d8e2ec;font-size:12px;font-weight:600;text-align:left;padding:8px 11px;border-radius:8px;white-space:nowrap;z-index:40;box-shadow:0 6px 18px rgba(0,0,0,.28);line-height:1.75}
+.seg>.tip{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);background:#fff;color:#1d2433;border:1px solid #d8e2ec;font-size:12px;font-weight:600;text-align:left;padding:8px 11px;border-radius:8px;white-space:nowrap;z-index:40;box-shadow:0 6px 18px rgba(0,0,0,.28);line-height:1.75}
 .seg:hover>.tip{display:block}
 .seg:first-child>.tip{left:0;transform:none}
 .seg:last-child>.tip{left:auto;right:0;transform:none}
