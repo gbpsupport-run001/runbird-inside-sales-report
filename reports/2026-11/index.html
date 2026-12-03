@@ -100,6 +100,8 @@ details .w{margin:0 10px 10px;border:0}
 .good{color:#0E9F6E;font-weight:700}
 .bad{color:#E05252;font-weight:700}
 .wvis{overflow:visible}
+.khost{position:relative;cursor:default}
+.khost:hover .rtip{display:block}
 .rhost{position:relative;cursor:default}
 .rtip{display:none;position:absolute;top:calc(100% + 4px);left:0;width:350px;max-width:84vw;white-space:pre-line;text-align:left;font-weight:500;font-size:12px;line-height:1.65;background:#16324a;color:#fff;padding:10px 12px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.28);z-index:60;max-height:46vh;overflow-y:auto}
 .rhost:hover .rtip{display:block}
@@ -147,11 +149,11 @@ section.in h2 .no{animation:fadeUp .5s ease}
 </div>
 
 <div class=k>
-<div><span class=lab>アポ数</span><b class=count data-to="55">0</b><span>目標103件 ・ 達成率53.4%<br>アポ率 1.31%</span></div>
-<div><span class=lab>入室数</span><b class=count data-to="39">0</b><span>目標56件 ・ 達成率69.6%<br>再営は1行動として数える</span></div>
-<div><span class=lab>GET数</span><b class=count data-to="2" data-suffix="件">0</b><span>目標15件 ・ 達成率13.3%</span></div>
-<div><span class=lab>初期費用</span><b class=count data-to="37" data-suffix="万円">0</b><span>¥370,000</span></div>
-<div><span class=lab>月額費用</span><b class=count data-to="4.6" data-dec="1" data-suffix="万円">0</b><span>新規月額 ¥46,000／月</span></div>
+<div class=khost><span class=lab>アポ数</span><b class=count data-to="55">0</b><span class="tip rtip">目標は103件、達成率は53.4%です。コール4,197件からアポ55件で、アポ率は1.31%</span></div>
+<div class=khost><span class=lab>入室数</span><b class=count data-to="39">0</b><span class="tip rtip">目標は56件、達成率は69.6%です。再営は1行動として数えています</span></div>
+<div class=khost><span class=lab>GET数</span><b class=count data-to="2" data-suffix="件">0</b><span class="tip rtip">目標は15件、達成率は13.3%です。GETは買取はるきちと結心美装の2件</span></div>
+<div class=khost><span class=lab>初期費用</span><b class=count data-to="37" data-suffix="万円">0</b><span class="tip rtip" style="left:auto;right:0">合計¥370,000。内訳は、買取はるきちの一括¥260,000と、結心美装の初期¥110,000</span></div>
+<div class=khost><span class=lab>月額費用</span><b class=count data-to="4.6" data-dec="1" data-suffix="万円">0</b><span class="tip rtip" style="left:auto;right:0">新規の月額は¥46,000／月。結心美装の月額¥46,000×24か月です</span></div>
 </div></div>
 
 <section>
