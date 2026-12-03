@@ -150,6 +150,9 @@ main{position:relative;z-index:2}
 #botChar{width:86px;height:86px;cursor:pointer;filter:drop-shadow(0 8px 16px rgba(43,33,24,.25));animation:bob 2.6s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 #botBubble{background:#fff;border:1.5px solid #E5A83B;border-radius:14px;padding:6px 12px;font-size:12.5px;font-weight:700;box-shadow:0 6px 24px rgba(43,33,24,.12);margin-bottom:6px;cursor:pointer}
+.hero h1{color:#fff}
+.eyebrow{color:#FFD9A0}
+.hero .sub{color:rgba(255,255,255,.88)}
 .tip.rtip{top:calc(100% + 4px);left:10px}
 .rtip.tipdr{left:22px}
 #botPanel{display:none;width:320px;max-width:86vw;background:#fff;border:1.5px solid #F0E4D3;border-radius:16px;box-shadow:0 18px 50px rgba(43,33,24,.25);overflow:hidden;text-align:left;margin-bottom:10px}
@@ -229,14 +232,19 @@ main{position:relative;z-index:2}
 <details><summary class=fsub>行動になった（3件） ▾</summary>
 <table>
 <tr><th>日付</th><th>店舗名</th><th>区分</th><th>結果</th></tr>
-<tr><td>12/1</td><td>Total Beauty Salon Olive</td><td>詰め通過</td><td>NG</td></tr>
-<tr><td>12/2</td><td>salon’de hana～home～</td><td>詰め通過</td><td>NG</td></tr>
-<tr><td>12/2</td><td>花屋tayori</td><td>詰め通過</td><td>NG</td></tr>
+<tr><td>12/1</td><td>Total Beauty Salon Olive</td><td class=rhost>詰め通過<span class="tip rtip tipdr">詰め通過｜担当：吉村準平</span></td><td>NG</td></tr>
+<tr><td>12/2</td><td>salon’de hana～home～</td><td class=rhost>詰め通過<span class="tip rtip tipdr">詰め通過｜担当：齋藤立</span></td><td>NG</td></tr>
+<tr><td>12/2</td><td>花屋tayori</td><td class=rhost>詰め通過<span class="tip rtip tipdr">詰め通過｜担当：齋藤立</span></td><td>NG</td></tr>
 </table></details>
 <details><summary class=fsub>行動にならなかった（1件） ▾</summary>
 <table>
 <tr><th>日付</th><th>店舗名</th><th>区分</th><th>理由</th></tr>
-<tr><td>12/2</td><td>やよい鍼灸訪問</td><td>詰め通過</td><td>結果報告なし</td></tr>
+<tr><td>12/2</td><td>やよい鍼灸訪問</td><td class=rhost>詰め通過<span class="tip rtip tipdr">詰め通過｜板の記録：即詰め・カンB</span></td><td>結果報告なし</td></tr>
+</table></details>
+<details><summary class=fsub>詰めで止まった（1件） ▾</summary>
+<table>
+<tr><th>日付</th><th>店舗名</th><th>区分</th><th>その後</th></tr>
+<tr><td>12/4</td><td>翌アポ 10:00（イシカワさん）</td><td class=rhost>詰めF<span class="tip rtip tipdr">12/3に齋藤立が詰めを行い「F」（キャッチできず）。佐久間：明日朝キャッチし、Fだったら待機だけします</span></td><td>12/4朝に再キャッチ予定</td></tr>
 </table></details>
 </div>
 </details>
@@ -888,6 +896,23 @@ Maria&#x27;s
 <section>
 <h2><span class=no>08</span>商談結果とGET実績</h2>
 <p>結果報告は4件で、案件ベースの行動は3件です（オノフメディックは11月に行動済みの案件の継続のため、行動数には含めていません）。最終結果は4件すべてNGでした。NGの理由は、集客に困っていない（Olive）、金額（salon’de hana）、タイミング（花屋tayori。12/17の結婚式会場との商談を聞いてから）、既存の対策でやる（オノフメディック）です。</p>
+<h3>NG理由の内訳（営業の報告ベース）</h3>
+<div class=pie-wrap>
+<div class=pie style="background:conic-gradient(#FF8A3D 0 25%,#2FBF8F 25% 50%,#3FA7F5 50% 75%,#B07FE8 75% 100%)"><span>NG<br>4件</span></div>
+<ul class=legend>
+<li><span class=dot style="background:#FF8A3D"></span>集客意欲：1件（25%）</li>
+<li><span class=dot style="background:#2FBF8F"></span>タイミング：1件（25%）</li>
+<li><span class=dot style="background:#3FA7F5"></span>商品の内容：1件（25%）</li>
+<li><span class=dot style="background:#B07FE8"></span>費用：1件（25%）</li>
+</ul>
+</div>
+<div class=w><table>
+<tr><th>区分</th><th>件数</th><th>店舗名</th><th>理由（報告より）</th></tr>
+<tr><td>集客意欲</td><td>1件</td><td>Total Beauty Salon Olive</td><td>インスタとGoogleマップで十分集客できる。従業員を雇う予定も店舗拡大の予定もない満足客</td></tr>
+<tr><td>タイミング</td><td>1件</td><td>花屋tayori</td><td>12/17に結婚式会場との商談があり、それを聞いてからじゃないと決められない</td></tr>
+<tr><td>商品の内容</td><td>1件</td><td>株式会社オノフメディック</td><td>とりあえず既存の対策でやる、が覆らなかった</td></tr>
+<tr><td>費用</td><td>1件</td><td>salon’de hana～home～</td><td>借金でぎりぎり。お金はどうしても払えない</td></tr>
+</table></div>
 <details open><summary>佐久間一彰の結果報告一覧（4件）</summary>
 <div class="w wvis"><table>
 <tr><th>日付</th><th>店舗名</th><th>結果</th><th>その後</th></tr>
